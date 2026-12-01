@@ -47,7 +47,7 @@
     "devDependencies": {
         "@tryghost/release-utils": "0.10.1",
         "@tryghost/theme-translations": "0.0.22",
-        "autoprefixer": "10.7.0",
+        "autoprefixer": "10.7.1",
         "beeper": "2.1.0",
         "cssnano": "9.9.0",
         "gscan": "6.7.0",
@@ -58,7 +58,7 @@
         "gulp-uglify": "3.0.2",
         "gulp-zip": "6.1.0",
         "inquirer": "14.3.1",
-        "postcss": "8.5.33",
+        "postcss": "8.5.34",
         "postcss-color-mod-function": "4.1.1",
         "postcss-easy-import": "4.0.0",
         "pump": "3.0.4",
